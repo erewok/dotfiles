@@ -40,7 +40,6 @@ in
     "slack"
   ];
   homebrew.brews = [
-    "helm"
     "pango" # required for weasyprint
     # PostgreSQL managed by Homebrew so brew services handles launchd + initdb
     {
@@ -49,7 +48,6 @@ in
       link = true;
     }
     "pgvector"
-    "qsv"
   ];
 
   # kubectl plugins not in nixpkgs — install via krew at build time

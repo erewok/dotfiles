@@ -64,7 +64,6 @@
   # Distrusted CAs: names must match entries in /etc/ssl/certs/ca-certificates.crt
   security.pki.caCertificateBlacklist = [
     "Comodo AAA Services root"
-    "emSign ECC Root CA - G3"
   ];
   services.pipewire = {
     enable = true;

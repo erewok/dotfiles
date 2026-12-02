@@ -34,12 +34,14 @@ in
   # Work machine packages — k8s, cloud, and infra tooling
   environment.systemPackages = with pkgs; [
     pkgs-master.linkerd_edge
+    acli # Atlassian CLI (was brew atlassian/acli/acli)
     argocd
     argo-workflows
     azure-cli
     chezmoi
     dive
     egctl
+    grafana-loki # provides logcli (was brew logcli)
     kubectl
     kubecolor
     kubeconform
@@ -49,6 +51,7 @@ in
     kubelogin # Azure AD credential plugin (was brew azure/kubelogin, moved to nixpkgs)
     kubernetes-helm
     krew
+    opentofu
     popeye
     redis
     starship

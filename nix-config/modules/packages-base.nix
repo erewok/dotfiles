@@ -23,6 +23,7 @@
     gopls
     gotools
     graphviz
+    herdr
     htop
     hugo
     jq
@@ -32,6 +33,7 @@
     llvmPackages.libclang
     libiconv
     libressl
+    llama-cpp
     lstr
     nasm
     netcat
@@ -40,10 +42,13 @@
     nix-zsh-completions
     nixpkgs-fmt
     nmap
+    nodejs
     openssh
     openssl
+    pre-commit
     protobuf
     python3
+    qsv
     rectangle
     ripgrep
     rustup
