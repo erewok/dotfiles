@@ -34,6 +34,7 @@ in
   # Personal-machine-only homebrew packages
   homebrew.casks = [ "1password" ];
   homebrew.brews = [
+    "kind"
     # PostgreSQL managed by Homebrew so brew services handles launchd + initdb
     {
       name = "postgresql@18";
